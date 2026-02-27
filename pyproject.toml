@@ -1,0 +1,10 @@
+[project]
+name = "frozenlake"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium[classic-control]>=1.2.3",
+    "stable-baselines3>=2.7.1",
+]
